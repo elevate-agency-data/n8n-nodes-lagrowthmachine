@@ -1,0 +1,20 @@
+{
+  "node": "n8n-nodes-lagrowthmachine.Lagrowthmachine",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "La Growth Machine"
+  ],
+  "resources": {
+    "credentialDocumentation": [
+      {
+        "url": "https://documenter.getpostman.com/view/2071164/TVCmSkH2"
+      }
+    ],
+    "primaryDocumentation": [
+      {
+        "url": "https://documenter.getpostman.com/view/2071164/TVCmSkH2"
+      }
+    ]
+  }
+}
