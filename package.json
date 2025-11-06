@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-lagrowthmachine",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Node N8N to interact with La Growth Machine",
   "license": "MIT",
   "homepage": "https://github.com/elevate-agency-data/n8n-nodes-lagrowthmachine",
